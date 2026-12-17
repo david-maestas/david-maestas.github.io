@@ -633,6 +633,23 @@
       ],
       "owner_index": 6,
       "source": "https://api.crossref.org/works/10.64898/2026.01.05.697727"
+    },
+    {
+      "id": "preprint-fire-plotting-studio",
+      "doi": "10.64898/2026.12.11.773400",
+      "title": "FIRE Plotting Studio links experimental design and statistical results to inspectable scientific figures",
+      "type": "preprint",
+      "authors": [
+        "David R. Maestas",
+        "Tracey Moyston",
+        "Jacqueline Avila",
+        "Casey Cargill",
+        "Leon Xuanyu Min",
+        "Alexander Park",
+        "Jonathan P. Vande Geest"
+      ],
+      "owner_index": 0,
+      "source": "https://www.biorxiv.org/content/10.64898/2026.12.11.773400v1"
     }
   ]
 }

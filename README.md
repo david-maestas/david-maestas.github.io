@@ -1,4 +1,4 @@
-﻿# David R. Maestas, Jr., PhD - Personal Website
+# David R. Maestas, Jr., PhD - Personal Website
 
 Static academic personal website built with plain HTML, CSS, and vanilla JavaScript.
 
@@ -45,9 +45,10 @@ dates when page content changes. Commit locally before a separately authorized p
 ## Content status — November 2026
 
 The web pages reflect the November 2026 CV and list 23 peer-reviewed articles.
-The two FIRE software manuscripts are **in preparation**; public code availability
-has not been verified, so no software repository or preprint links are presented.
-The software cards link to contact information for availability inquiries.
+The FIRE Plotting Studio bioRxiv preprint was posted December 15, 2026
+(DOI: 10.64898/2026.12.11.773400).
+FIRE Multiphoton Workbench remains in preparation. No public software downloads
+or repository links are presented.
 The Spring 2027 junior-instructor role is explicitly an upcoming appointment.
 
 Long author lists preserve publication order, show David's name in bold, and
