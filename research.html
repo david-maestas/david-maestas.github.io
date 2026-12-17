@@ -18,7 +18,7 @@
     <meta property="og:image:alt" content="Multiphoton image of an 8-week cultured vascular graft with original channel key and 100-micrometer scale bar">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-    <link rel="stylesheet" href="style.css?v=editorial-20261103">
+    <link rel="stylesheet" href="style.css?v=editorial-20261217">
   </head>
   <body class="page-research">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -26,7 +26,7 @@
       <nav class="nav container" aria-label="Main navigation">
         <a class="brand" href="index.html" aria-label="David R. Maestas, Jr. home"><span class="brand-mark" aria-hidden="true">DRM</span><span class="brand-text"><strong>David R. Maestas, Jr., PhD</strong><small>Biomedical Engineering</small></span></a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation"><span class="menu-label">Menu</span><span class="menu-icon" aria-hidden="true"><span></span><span></span></span></button>
-        <div class="nav-menu" id="nav-menu"><a href="index.html#about">About</a><a class="active" href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="cv.html">CV</a><a href="contact.html">Contact</a><a class="nav-button" href="assets/CV_David_Maestas_Nov_2026.pdf" download="David_R_Maestas_CV_Nov_2026.pdf">Download CV</a></div>
+        <div class="nav-menu" id="nav-menu"><a href="index.html#about">About</a><a class="active" href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="cv.html">CV</a><a href="contact.html">Contact</a><a class="nav-button" href="assets/CV_David_Maestas_Dec_2026.pdf" download="David_R_Maestas_CV_Dec_2026.pdf">Download CV</a></div>
       </nav>
     </header>
     <main id="main-content" tabindex="-1">
@@ -116,17 +116,36 @@
           <article class="program-block" id="software">
             <p class="section-kicker">Research tools</p>
             <h2>Software for quantitative tissue research</h2>
-            <div class="card-grid two">
-              <div class="card">
-                <h3>FIRE Plotting Studio</h3>
-                <p>A scientific analysis and visualization application developed in MATLAB and Python. It connects experimental design and saved statistical results to editable figures and offline Figure Inspection Packages.</p>
-                <p class="status-note"><a href="publications.html#preprint-fire-plotting-studio">Read the bioRxiv preprint</a>. The software is not yet publicly available.</p>
+            <div class="card fire-feature">
+              <div>
+                <div class="fire-heading">
+                  <img class="fire-logo" src="assets/fire/plotting_studio_logo.png" width="32" height="32" alt="">
+                  <h3>FIRE Plotting Studio</h3>
+                </div>
+                <p>This MATLAB and Python application links editable figures to experimental design and saved statistical results. Figure Inspection Packages let readers review the data and analysis behind each panel offline.</p>
+                <div class="button-row">
+                  <a class="text-link" href="https://doi.org/10.64898/2026.12.11.773400">Read the bioRxiv preprint</a>
+                  <a class="text-link" href="publications.html#preprint-fire-plotting-studio">View citation</a>
+                </div>
+                <p class="status-note">The software is not yet publicly available.</p>
               </div>
-              <div class="card">
-                <h3>FIRE Multiphoton Workbench</h3>
-                <p>A MATLAB application for multichannel 3D microscopy, image preparation, and quantitative second-harmonic generation analysis of collagen, with saved sessions and processing provenance.</p>
-                <p class="status-note">Manuscript in preparation. <a href="contact.html">Contact me about software availability.</a></p>
-              </div>
+              <figure class="fire-figure">
+                <a class="fire-artwork" href="https://doi.org/10.64898/2026.12.11.773400">
+                  <picture>
+                    <source type="image/webp" srcset="assets/fire/fig2f-response-surface.webp">
+                    <img loading="lazy" decoding="async" width="2871" height="2526" src="assets/fire/fig2f-response-surface.png" alt="FIRE Plotting Studio preprint, Figure 2f. A 3D surface shows simulated Arg1 expression (RQ) by stiffness (kPa) and IL-4 concentration (ng/mL).">
+                  </picture>
+                </a>
+                <figcaption>
+                  <span>Figure 2f · Synthetic data</span>
+                  <a href="assets/fire/fig2f-response-surface.png">Full resolution</a>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="card">
+              <h3>FIRE Multiphoton Workbench</h3>
+              <p>A MATLAB application for multichannel 3D microscopy, image preparation, and quantitative second-harmonic generation analysis of collagen, with saved sessions and processing provenance.</p>
+              <p class="status-note">Manuscript in preparation. <a href="contact.html">Contact me about software availability.</a></p>
             </div>
           </article>
           <article class="program-block vision-block" id="long-term-direction">

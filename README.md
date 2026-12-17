@@ -42,9 +42,9 @@ Check internal links and anchors, all CV download links, image loading, mobile
 navigation, keyboard focus, and page metadata after editing. Update the sitemap
 dates when page content changes. Commit locally before a separately authorized push.
 
-## Content status — November 2026
+## Content status — December 2026
 
-The web pages reflect the November 2026 CV and list 23 peer-reviewed articles.
+The web pages reflect the December 2026 CV and list 23 peer-reviewed articles.
 The FIRE Plotting Studio bioRxiv preprint was posted December 15, 2026
 (DOI: 10.64898/2026.12.11.773400).
 FIRE Multiphoton Workbench remains in preparation. No public software downloads
@@ -56,6 +56,14 @@ expand through native keyboard-accessible details. Search includes the complete
 author lists, David's canonical name, and publication years; accents are optional.
 The author metadata file is a maintenance record, not a client-side request.
 
-The downloadable PDF is `assets/CV_David_Maestas_Nov_2026.pdf`. Its two FIRE
-research-output lines state that the manuscripts are in preparation; the original
-supplied CV was preserved. All eight download controls point to this website copy.
+All eight CV downloads use the original December PDF at
+`assets/CV_David_Maestas_Dec_2026.pdf`. The previous file remains available
+for existing links.
+
+## FIRE Plotting Studio artwork
+
+The research and preprint entries show the original flame logo and Figure 2f
+from [Maestas et al., bioRxiv (2026)](https://doi.org/10.64898/2026.12.11.773400).
+The response surface uses synthetic data. The PNG and lossless WebP in
+`assets/fire/` reproduce the same panel from the author’s high-resolution
+export, with the manuscript crop and all axes, units and color scale intact.

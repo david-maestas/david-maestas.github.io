@@ -210,6 +210,44 @@ main:focus { outline: none; }
 .program-content .card h3 { font-size: 1rem; margin-bottom: 14px; }
 .program-content .card p { font-size: 0.88rem; }
 .program-content .card .status-note { font-size: 0.8rem; margin-top: 20px; color: var(--accent); }
+
+/* FIRE Plotting Studio */
+.fire-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 46%;
+  column-gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+}
+.fire-heading { display: flex; align-items: center; gap: 10px; }
+.fire-logo { flex: none; width: 32px; height: 32px; }
+.program-content .fire-heading h3 { margin: 0; font-size: 1.2rem; }
+.fire-feature .fire-heading { margin-bottom: 14px; }
+.fire-feature .button-row { margin-top: 18px; gap: 10px 24px; }
+.fire-feature .text-link { margin-top: 0; }
+.fire-feature .status-note { font-style: italic; }
+.fire-feature + .card { margin-top: 30px; }
+.fire-figure { width: 100%; max-width: 440px; justify-self: center; }
+.fire-artwork { display: block; padding: 3%; background: white; border: 1px solid var(--line); border-radius: var(--radius); }
+.fire-artwork:hover { border-color: var(--accent); }
+.fire-artwork img { width: 100%; height: auto; }
+.fire-figure figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 14px;
+  padding-top: 6px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.fire-figure figcaption a { display: inline-flex; align-items: center; min-height: 32px; }
+.preprint-entry.fire-feature { grid-template-columns: minmax(0, 1fr) max(260px, 35%); }
+.preprint-entry .fire-heading { align-items: flex-start; margin-bottom: 0; }
+.preprint-entry .fire-logo { width: 26px; height: 26px; }
+@media (max-width: 680px) {
+  .fire-feature, .preprint-entry.fire-feature { grid-template-columns: 1fr; row-gap: 22px; }
+}
+
 .vision-block { border-top: 1px solid var(--line); padding-top: 38px; }
 .questions-heading { font-size: 1rem; margin-top: 26px; }
 .research-questions { padding-left: 22px; margin: 16px 0 0; color: var(--muted); font-size: 0.96rem; }

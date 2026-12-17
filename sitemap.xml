@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://david-maestas.github.io/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://david-maestas.github.io/assets/david-maestas-headshot.jpg</image:loc>
       <image:title>David R. Maestas, Jr., PhD</image:title>
@@ -12,6 +12,10 @@
   <url>
     <loc>https://david-maestas.github.io/research.html</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://david-maestas.github.io/assets/fire/fig2f-response-surface.png</image:loc>
+      <image:title>FIRE Plotting Studio, Figure 2f · 3D response surface from synthetic data</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://david-maestas.github.io/publications.html</loc>
@@ -23,10 +27,10 @@
   </url>
   <url>
     <loc>https://david-maestas.github.io/contact.html</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://david-maestas.github.io/privacy.html</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
