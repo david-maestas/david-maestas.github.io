@@ -56,7 +56,7 @@ expand through native keyboard-accessible details. Search includes the complete
 author lists, David's canonical name, and publication years; accents are optional.
 The author metadata file is a maintenance record, not a client-side request.
 
-All eight CV downloads use the original December PDF at
+All eight CV downloads use the December 23, 2026 revision of the PDF at
 `assets/CV_David_Maestas_Dec_2026.pdf`. The previous file remains available
 for existing links.
 
